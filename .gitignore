@@ -1,0 +1,7 @@
+# 测试运行日志
+tools/test.out
+
+# OS 垃圾
+Thumbs.db
+.DS_Store
+desktop.ini

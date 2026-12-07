@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "书签 AI 命名",
+  "version": "0.1.12",
+  "description": "手动给网页 AI 起名【标签】名称｜用途并写入书签；url→命名 记录存本地，作为唯一权威，绝不后台自动改写。",
+  "permissions": ["bookmarks", "storage", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "书签 AI 命名",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" }
+  },
+  "options_page": "options.html",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "minimum_chrome_version": "102"
+}

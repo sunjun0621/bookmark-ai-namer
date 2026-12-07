@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<style>
+  body{ width:320px; padding:14px; }
+  button{ width:100%; }
+  .ai{ background:var(--acc-soft); color:var(--acc); font-weight:600; margin-bottom:12px; }
+  .write{ background:var(--acc); color:#fff; font-weight:600; margin-top:12px; }
+  .ai:active:not(:disabled),.write:active:not(:disabled){ transform:translateY(1px); }
+  .head{ margin-bottom:12px; }
+  .head .t{ font-size:13px; font-weight:600; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .head .u{ font-size:11px; color:var(--mut); margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .f{ display:flex; align-items:center; gap:10px; margin:8px 0; }
+  .f>span{ width:32px; color:var(--mut); font-size:12px; flex:none; }
+  .f select,.f input{ flex:1; min-width:0; }
+  .prev{ margin-top:12px; padding:9px 11px; background:var(--soft); border:1px solid var(--line); border-radius:8px; font-size:12.5px; word-break:break-all; min-height:34px; line-height:1.4; }
+  .foot{ margin-top:10px; text-align:center; }
+  .foot a{ color:var(--mut); font-size:11.5px; text-decoration:none; } .foot a:hover{ color:var(--acc); }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div class="t" id="pageTitle">—</div>
+    <div class="u" id="pageUrl"></div>
+  </div>
+
+  <button id="ai" class="ai">✦ AI 命名</button>
+
+  <div class="f"><span>标签</span><select id="prefix"></select></div>
+  <div class="f"><span>名称</span><input id="name" maxlength="14" placeholder="≤14字"></div>
+  <div class="f"><span>用途</span><input id="kw" maxlength="8" placeholder="可空"></div>
+  <div class="f"><span>目录</span><select id="folder"></select></div>
+
+  <div class="prev" id="preview">—</div>
+
+  <button id="write" class="write">写入书签</button>
+  <div class="status" id="status"></div>
+
+  <div class="foot"><a href="#" id="opt">设置 · 接口 / 密钥 / 标签</a></div>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
